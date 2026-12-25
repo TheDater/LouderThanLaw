@@ -1,0 +1,15 @@
+{
+ "version": "0.10.1",
+ "size": 77975773,
+ "sha256": "b117d943fcdcc5976de66dd731171ba23757b702d8e4aa2cd4411e2a8341bf80",
+ "notes": [
+  "Tighter, lower sprint",
+  "Vault shots and new air aims",
+  "Flow and Air meters",
+  "Ropes keep your speed",
+  "Full dreads, and hair and outfit colors that work"
+ ],
+ "parts": [
+  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.10.1.zip"
+ ]
+}
