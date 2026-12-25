@@ -1,14 +1,18 @@
 {
- "version": "0.16",
- "size": 78423962,
- "sha256": "424429fb8e331b03166ac97f48dc22f0c2dc8295e9cce263e858deee88da947b",
+ "version": "0.17",
+ "size": 80022422,
+ "sha256": "b30899577da64c27466742365f63db3a4927ce9d06ff83fe2b60a3521d09c586",
  "notes": [
-  "Personalities: ten of them, each with their own stance, walk and tricks. Y to switch, B to show it off",
-  "Leave him standing and he gets up to things",
-  "Too cool is a whole new walk",
-  "New way around tall walls"
+  "Every personality now has its own wall jump and its own double jump. Looks only, nobody gets an edge.",
+  "Too cool: bouncy walk with the hair rub and the finger point, runs walls lying down with his hands behind his head, and finds himself a high spot when you leave him alone.",
+  "Heavy hitter: swings that end in a rising knee, a menacing guard walk, explodes off walls.",
+  "Runway: a real strut, one for her and one for him, and a run of poses.",
+  "Bounce: dances to the music that is really playing (N turns it on and off). His ropes and jumps are sound waves.",
+  "Big man flexes while he walks. Old injury trips over everything in style. Hands in pockets never takes them out.",
+  "Bad signal comes apart and puts himself back together, everywhere. He can never sit down.",
+  "Tall walls: he spins around the corner now instead of hugging it."
  ],
  "parts": [
-  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.16.zip"
+  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.17.zip"
  ]
 }
