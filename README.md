@@ -1,8 +1,8 @@
 # LOUDER THAN LAW
 
-Play test builds for Windows. Newest version: **0.10.1**
+Play test builds for Windows. Newest version: **0.11**
 
-**[Download](https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.10.1.zip)** (74 MB)
+**[Download](https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.11.zip)** (75 MB)
 
 1. Unzip it first. Do not run it from inside the zip.
 2. Open `LouderThanLaw.exe`. Windows may say it "protected your PC" because the game is new and unsigned: **More info > Run anyway**.
@@ -10,12 +10,12 @@ Play test builds for Windows. Newest version: **0.10.1**
 
 Already have it? Press the **Update** button on the start menu.
 
-New in 0.10.1:
+New in 0.11:
 
-- Tighter, lower sprint
-- Vault shots and new air aims
-- Flow and Air meters
-- Ropes keep your speed
-- Full dreads, and hair and outfit colors that work
+- Low, heavy run
+- Second jump goes where you point
+- Dive, one-hand and upside down shots
+- New slides, ropes and vaults
+- Stronger poses, standing and moving
 
 Needs 64-bit Windows 10 or 11. Episode 01 has flashing lights, loud sounds and a jump scare (F8 turns the flashing down).
