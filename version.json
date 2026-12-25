@@ -1,14 +1,14 @@
 {
- "version": "0.14",
- "size": 78300985,
- "sha256": "bf99635c898d86957cf47884e41e95989b00ce6cf23d2238ed5ca2829de65541",
+ "version": "0.15",
+ "size": 78368521,
+ "sha256": "84cac657341f8872d18bbb85a921f2ceebd3934d0a80d0c9353b252e3b8e3f99",
  "notes": [
-  "The walk is fixed: feet land the way they should",
-  "Look out of cover, then lean all the way out to aim, high or low",
-  "Real steps along cover, and he slings himself around corners",
-  "New crouch walk"
+  "The walk is rebuilt from real recorded people",
+  "Ten slow walks with their own personality. Press Y to switch",
+  "Low cover: a plain low walk along it and around the corner",
+  "Jump at a wall and slide down it"
  ],
  "parts": [
-  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.14.zip"
+  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.15.zip"
  ]
 }
