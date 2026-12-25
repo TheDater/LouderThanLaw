@@ -1,14 +1,15 @@
 {
- "version": "0.12",
- "size": 78196515,
- "sha256": "ac7c4c2f7246c54fa211a7f83659da53b66d2ee3537c73dc773f49a9f3362368",
+ "version": "0.13",
+ "size": 78273133,
+ "sha256": "9e0489dbf970cf553dcc13138bc4c003a5f54a5274efa145772987f1d29e2a26",
  "notes": [
-  "Aim leans with your stick",
-  "Hop from box to box",
-  "Crouch, and slide or roll into cover",
-  "Free falls and better ropes"
+  "Calmer body: less sway on swings and turns",
+  "New walk, slow walk and crouch walk",
+  "Cover: signs, corners and peeking",
+  "Jump off heads, and moves on time play a tune (F6 turns it off)",
+  "No shooting while rolling"
  ],
  "parts": [
-  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.12.zip"
+  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.13.zip"
  ]
 }
