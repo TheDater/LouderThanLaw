@@ -1,15 +1,14 @@
 {
- "version": "0.11",
- "size": 78164047,
- "sha256": "f4bfed70e5275db76efded27bf3078982a1059ab0ba6d5fc62ce046c947f8e98",
+ "version": "0.12",
+ "size": 78196515,
+ "sha256": "ac7c4c2f7246c54fa211a7f83659da53b66d2ee3537c73dc773f49a9f3362368",
  "notes": [
-  "Low, heavy run",
-  "Second jump goes where you point",
-  "Dive, one-hand and upside down shots",
-  "New slides, ropes and vaults",
-  "Stronger poses, standing and moving"
+  "Aim leans with your stick",
+  "Hop from box to box",
+  "Crouch, and slide or roll into cover",
+  "Free falls and better ropes"
  ],
  "parts": [
-  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.11.zip"
+  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.12.zip"
  ]
 }
