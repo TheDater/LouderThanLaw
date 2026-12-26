@@ -1,8 +1,8 @@
 # LOUDER THAN LAW
 
-Play test builds for Windows. Newest version: **0.17**
+Play test builds for Windows. Newest version: **0.18**
 
-**[Download](https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.17.zip)** (76 MB)
+**[Download](https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.18.zip)** (94 MB)
 
 1. Unzip it first. Do not run it from inside the zip.
 2. Open `LouderThanLaw.exe`. Windows may say it "protected your PC" because the game is new and unsigned: **More info > Run anyway**.
@@ -10,15 +10,15 @@ Play test builds for Windows. Newest version: **0.17**
 
 Already have it? Press the **Update** button on the start menu.
 
-New in 0.17:
+New in 0.18:
 
-- Every personality now has its own wall jump and its own double jump. Looks only, nobody gets an edge.
-- Too cool: bouncy walk with the hair rub and the finger point, runs walls lying down with his hands behind his head, and finds himself a high spot when you leave him alone.
-- Heavy hitter: swings that end in a rising knee, a menacing guard walk, explodes off walls.
-- Runway: a real strut, one for her and one for him, and a run of poses.
-- Bounce: dances to the music that is really playing (N turns it on and off). His ropes and jumps are sound waves.
-- Big man flexes while he walks. Old injury trips over everything in style. Hands in pockets never takes them out.
-- Bad signal comes apart and puts himself back together, everywhere. He can never sit down.
-- Tall walls: he spins around the corner now instead of hugging it.
+- The closet: 12 whole looks, plus tops, legs, shoes, headwear, eyewear and layers that mix and match with patterns, prints and colors
+- New person: Paz, with a torn poncho, hanging braids, painted symbols and bare feet, wolf feet or strap sandals
+- New personality: No trouble
+- Too cool relaxes with his hands behind his head, and gets a hooded cloak on the high spot
+- Heavy hitter: lunging knee, overhand slam, two hands broken over the knee
+- Hands in pockets catches ropes with his feet, five different ways
+- Bad signal loses more parts, and chases them off walls
+- Hands and arms go around the body instead of through it
 
 Needs 64-bit Windows 10 or 11. Episode 01 has flashing lights, loud sounds and a jump scare (F8 turns the flashing down).
