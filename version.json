@@ -1,16 +1,15 @@
 {
- "version": "0.19",
- "size": 97471445,
- "sha256": "ce5d24fc799983aca5a1343815e07d8d52e0a97a9e25de5ca4fd7cfc20247669",
+ "version": "0.20",
+ "size": 97477386,
+ "sha256": "53295d1c7aed262e9829ac30ab44667975dbd849d5cf40e8d4ecdf65063fcf19",
  "notes": [
-  "Low stance behind cover: the gun stays in his right hand and his left hand goes to the floor, on both sides",
-  "Everybody runs their own way now, at a jog and at a sprint. Same speed as before",
-  "Too cool jogs with his hands behind his head and sprints with both arms swept back",
-  "Heavy hitter jogs throwing jabs, Bounce spreads his arms and flies, No trouble runs with his hands up",
-  "Bad signal loses parts while running: they blink out, or drop off and hop after him",
-  "Bad signal sometimes drops out completely and comes straight back"
+  "Everybody crouches their own way: fists on the floor, hands on the knees, palms up, a hand on the headphones",
+  "Rails: the arms have personality. Arms crossed, jabs, a flex, a pose, hands up and shaking",
+  "Rope swings: the legs differ. Crossed ankles, a tuck and kick, one knee up, running on nothing",
+  "The normal walk keeps more of each personality's slow walk",
+  "From 0.19: a run for every personality, Bad signal loses parts while running, and the low stance keeps the gun in the right hand"
  ],
  "parts": [
-  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.19.zip"
+  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.20.zip"
  ]
 }
