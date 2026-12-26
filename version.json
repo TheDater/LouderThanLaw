@@ -1,18 +1,16 @@
 {
- "version": "0.18",
- "size": 98591399,
- "sha256": "cf3d0cc9262f3b00fc798f84bba8166a1d1361a906e4fe7b7d0ffacdd227ba78",
+ "version": "0.19",
+ "size": 97471445,
+ "sha256": "ce5d24fc799983aca5a1343815e07d8d52e0a97a9e25de5ca4fd7cfc20247669",
  "notes": [
-  "The closet: 12 whole looks, plus tops, legs, shoes, headwear, eyewear and layers that mix and match with patterns, prints and colors",
-  "New person: Paz, with a torn poncho, hanging braids, painted symbols and bare feet, wolf feet or strap sandals",
-  "New personality: No trouble",
-  "Too cool relaxes with his hands behind his head, and gets a hooded cloak on the high spot",
-  "Heavy hitter: lunging knee, overhand slam, two hands broken over the knee",
-  "Hands in pockets catches ropes with his feet, five different ways",
-  "Bad signal loses more parts, and chases them off walls",
-  "Hands and arms go around the body instead of through it"
+  "Low stance behind cover: the gun stays in his right hand and his left hand goes to the floor, on both sides",
+  "Everybody runs their own way now, at a jog and at a sprint. Same speed as before",
+  "Too cool jogs with his hands behind his head and sprints with both arms swept back",
+  "Heavy hitter jogs throwing jabs, Bounce spreads his arms and flies, No trouble runs with his hands up",
+  "Bad signal loses parts while running: they blink out, or drop off and hop after him",
+  "Bad signal sometimes drops out completely and comes straight back"
  ],
  "parts": [
-  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.18.zip"
+  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.19.zip"
  ]
 }
