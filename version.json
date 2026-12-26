@@ -1,15 +1,15 @@
 {
- "version": "0.20",
- "size": 97477386,
- "sha256": "53295d1c7aed262e9829ac30ab44667975dbd849d5cf40e8d4ecdf65063fcf19",
+ "version": "0.21",
+ "size": 97477986,
+ "sha256": "084189ccc9fdbed82e7ff344a131c2a6466f6af0fe4e64450401179e06c0ec23",
  "notes": [
-  "Everybody crouches their own way: fists on the floor, hands on the knees, palms up, a hand on the headphones",
-  "Rails: the arms have personality. Arms crossed, jabs, a flex, a pose, hands up and shaking",
-  "Rope swings: the legs differ. Crossed ankles, a tuck and kick, one knee up, running on nothing",
-  "The normal walk keeps more of each personality's slow walk",
-  "From 0.19: a run for every personality, Bad signal loses parts while running, and the low stance keeps the gun in the right hand"
+  "Bounce crouch: both hands on the headphones, elbows out, nodding hard to the beat",
+  "Too cool and Loose are back on the normal crouch",
+  "Hands in pockets can catch a rope in his teeth",
+  "Heads and arms stay closer to the body, so the joins show less",
+  "From 0.20: personality crouches, rail arms and rope swing legs"
  ],
  "parts": [
-  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.20.zip"
+  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.21.zip"
  ]
 }
