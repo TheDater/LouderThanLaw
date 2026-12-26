@@ -1,15 +1,15 @@
 {
- "version": "0.21",
- "size": 97477986,
- "sha256": "084189ccc9fdbed82e7ff344a131c2a6466f6af0fe4e64450401179e06c0ec23",
+ "version": "0.22",
+ "size": 97491569,
+ "sha256": "5c1551a49e14a7ac135cc2e2c70f780006b06d758c202135bb668b93a8189bf6",
  "notes": [
-  "Bounce crouch: both hands on the headphones, elbows out, nodding hard to the beat",
-  "Too cool and Loose are back on the normal crouch",
-  "Hands in pockets can catch a rope in his teeth",
-  "Heads and arms stay closer to the body, so the joins show less",
-  "From 0.20: personality crouches, rail arms and rope swing legs"
+  "First fight test: you have 100 health, and the dummies fight back once you hit one",
+  "Tap F (X on a controller) to punch, hold it for a heavy. Three hits to a combo, heavy last",
+  "Press Q (RB) when COUNTER shows over one winding up",
+  "Knocked out at zero health, then back on your feet",
+  "From 0.21: Bounce crouch, Hands in pockets catches ropes in his teeth"
  ],
  "parts": [
-  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.21.zip"
+  "https://raw.githubusercontent.com/TheDater/LouderThanLaw/main/Louder-Than-Law-0.22.zip"
  ]
 }
